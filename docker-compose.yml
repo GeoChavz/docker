@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  web:
+    image: mi-app-web
+    container_name: mi-app-web-compose
+    ports:
+      - "8081:80"
